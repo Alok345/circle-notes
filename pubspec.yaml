@@ -1,0 +1,52 @@
+name: circle_note_ai
+description: CircleNote AI — Screen region capture, OCR, Hindi AI summary notes.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management (manual providers — no code gen needed)
+  flutter_riverpod: ^2.5.1
+
+  # Database (Drift ORM)
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.20
+  path_provider: ^2.1.3
+  path: ^1.9.0
+
+  # UI & Fonts
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+
+  # Networking (Gemini API)
+  dio: ^5.4.3+1
+
+  # Secure Storage (API Key)
+  flutter_secure_storage: ^9.2.2
+
+  # Internationalization
+  intl: ^0.19.0
+
+  # Utilities
+  uuid: ^4.4.0
+  share_plus: ^12.0.2
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+  # Drift code generation only
+  drift_dev: ^2.18.0
+  build_runner: ^2.4.11
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
