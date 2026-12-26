@@ -20,5 +20,3 @@ flutter run
 ```
 
 The app uses a Gemini API key, configured through its settings. Screen selection uses Android platform channels and needs the relevant device permissions.
-
-The project currently declares `assets/images/` in `pubspec.yaml`, but that directory is not present in the repository. Create it locally before running Flutter if the asset check fails.
